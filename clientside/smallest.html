@@ -1,0 +1,16 @@
+<html>
+    <script>
+        function findsmallest(numbers) {
+            let smallest = numbers[0];
+            for (let i = 1; i < numbers.length; i++) {
+                if (numbers[i] < smallest) {
+                    smallest = numbers[i];
+                }
+            }
+            return smallest;
+        }
+        let numbers = [1, 90, 3, 4, 5];
+        let smallest = findsmallest(numbers);
+        console.log("The smallest number in the array is: " + smallest);
+    </script>
+</html>

@@ -1,0 +1,31 @@
+<html>  
+<head>
+
+
+</head>
+
+<body>
+
+    <script>
+        function sum(a, b, c, d) {//without return statement
+            let num = 5;
+            let sum = (a + b + c) - num;
+            console.log(sum);
+            console.log("author name is "+d);
+        }
+        sum(1, 2, 3, "blablabla");
+        //write a program a function without parameter, but a function with a local variable that is a sum of
+        // two numbers that needed to be returned to calling part
+        function add(){//function with return statement
+            let a=12;
+            let b=8;
+            let sum=a+b;
+            return sum;
+        }
+        let result=add();
+        console.log("the sum of two numbers is "+result);
+        
+    </script>
+
+</body>
+</html>

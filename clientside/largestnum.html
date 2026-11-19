@@ -1,0 +1,16 @@
+<html>
+    <script>
+        function findlargest(numbers) {
+            let largest = numbers[0];
+            for (let i = 1; i < numbers.length; i++) {
+                if (numbers[i] > largest) {
+                    largest = numbers[i];
+                }
+            }
+            return largest;
+        }
+        let numbers = [1, 90, 3, 4, 5];
+        let largest = findlargest(numbers);
+        console.log("The largest number in the array is: " + largest);
+    </script>
+</html>

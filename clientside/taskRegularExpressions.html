@@ -1,0 +1,83 @@
+<html>
+    <script>
+        // /[a-z]/ lowercase letters
+        // /[A-Z]/ uppercase letters
+        let text = "Hello World1";
+
+        console.log(/[a-aA-Z]/.test(text)); // true
+        console.log(/[0-9]/.test(text)); // true
+    </script>
+</html>
+
+/*
+question 1: check if a string contains a number
+task: write a javascript function called containsNumber()
+that checks whether a string contains at least one digit.
+
+make sure the function is taking a str as a parameter
+and returns boolean
+*/
+<script>
+function containsNumber(str) {  
+    return /[0-9]/.test(str);
+}                                   
+
+console.log(containsNumber("Hello World1"));    // true
+console.log(containsNumber("Hello World"));     // false        
+</script>
+
+/*
+question 2: check if a string contains uppercase letters 
+task: write a javascript function called hasUppercase() that checks whether a 
+string contains at least one uppercase letter.
+
+make sure the function is taking a str as a parameter
+and it returns boolean
+
+*/
+<Script>
+    function hasUppercase(str){
+        return /[A-Z]/.test(str);
+    }
+    console.log(hasUppercase("Hello World"));     // true
+    console.log(hasUppercase("hello world"));     // false
+</Script>
+
+/*
+write a function countConsonants that returns the number of consonants
+(all alphabetic characters that are not a, e, i, o, u) in a given string.
+The function should work with both uppercase and lowercase letters.
+
+This condition checks whether the character is an english alphabetic letter and not
+a vowel. If both conditions are ture, the program increases the consonant count by 1.
+
+*/
+<script>
+    function countConsonants(str) {
+        let Count = 0;
+        for (let i = 0; i < str.length; i++) {
+            let char = str[i];
+            if (/[a-zA-Z]/.test(char) && !/[aeiouAEIOU]/.test(char)) {
+                Count++;
+            }
+        }
+        return Count;
+    }
+    console.log(countConsonants("Hello World")); // 7
+    console.log(countConsonants("AEIOU")); // 0
+</script>
+
+<script>
+    function countC(str){
+        let count =0;
+        const vowels = 'aeiouAEIOU';
+        for(let char of str){
+            if(/[a-zA-Z]/.test(char) && !vowels.includes(char)){
+                count++;
+        }
+    }
+    return count;
+}
+console.log(countC("bipin ladduuuu"));
+</script>
+

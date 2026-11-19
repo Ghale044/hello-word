@@ -1,0 +1,8 @@
+      ol{
+        margin-top: 40px;
+        list-style-type: none;
+        display: flex;
+        gap: 30px;
+        margin-left: auto;
+        width: 400px;
+      } 
