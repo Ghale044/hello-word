@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NutriPlan | Good Food, Good Mood</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="site-header">
+
+    <a class="brand" href="#home">
+        nutri<span>plan</span><b>.</b>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#planner" class="nav-link">Meal Planner</a>
+        <a href="#ideas" class="nav-link">Meal Ideas</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="#planner" class="header-cta">
+        Plan my meals ↗
+    </a>
+
+</header>
+
+<!-- INTRO STRIP -->
+<section class="intro-strip">
+
+    <div class="section-wrap strip-inner">
+        <p>GOOD FOOD IS FOR EVERYONE</p>
+        <span>✳</span>
+        <p>KEEP IT SIMPLE</p>
+        <span>✳</span>
+        <p>MAKE ROOM FOR YOUR FAVOURITES</p>
+        <span>✳</span>
+        <p>ONE MEAL AT A TIME</p>
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="section-wrap features-section">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="eyebrow">YOUR EVERYDAY FOOD SIDEKICK</span>
+            <h2>A few good things<br>in one happy place.</h2>
+        </div>
+
+        <p>
+            From the first meal idea to your shopping list,
+            NutriPlan helps you bring a little more
+            organisation to your food routine.
+        </p>
+
+    </div>
+
+
+    <div class="feature-grid">
+
+        <article class="feature-card feature-green">
+            <div class="feature-icon">🥗</div>
+            <span class="card-number">01 / PLAN</span>
+            <h3>Make a meal plan</h3>
+            <p>Pick meals you actually enjoy and organise your week in a few clicks.</p>
+            <a href="#planner">Try the planner ↗</a>
+            <div class="decor-leaf">✳</div>
+        </article>
+
+        <article class="feature-card feature-peach">
+            <div class="feature-icon">🍑</div>
+            <span class="card-number">02 / DISCOVER</span>
+            <h3>Find fresh ideas</h3>
+            <p>Browse simple breakfast, lunch and dinner inspiration for busy days.</p>
+            <a href="#ideas">See meal ideas ↗</a>
+            <div class="decor-fruit">●</div>
+        </article>
+
+        <article class="feature-card feature-yellow">
+            <div class="feature-icon">💧</div>
+            <span class="card-number">03 / CHECK IN</span>
+            <h3>Track little habits</h3>
+            <p>Keep a gentle eye on your meals and water throughout the day.</p>
+            <a href="#planner">Check in today ↗</a>
+            <div class="decor-sun">✺</div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- MEAL PLANNER -->
+<section class="planner-section" id="planner">
+
+    <div class="section-wrap">
+
+        <div class="section-heading planner-heading">
+
+            <div>
+                <span class="eyebrow">YOUR WEEK, YOUR WAY</span>
+                <h2>Let's put something<br><span>good</span> on the menu.</h2>
+            </div>
+
+            <p>
+                Choose a day, add meals from the menu
+                and watch your plan come together.
+                Your plan is saved in this browser.
+            </p>
+
+        </div>
+
+
+        <div class="planner-layout">
+
+            <div class="planner-main panel">
+
+                <div class="planner-topline">
+                    <div>
+                        <h3>This week's plan</h3>
+                        <p class="muted">A little structure, lots of flexibility.</p>
+                    </div>
+
+                    <span class="saved-label">
+                        <span></span> Saved on this device
+                    </span>
+                </div>
+
+
+                <div class="day-tabs" id="dayTabs">
+
+                    <button class="day-tab active" data-day="Monday">Mon<small>01</small></button>
+                    <button class="day-tab" data-day="Tuesday">Tue<small>02</small></button>
+                    <button class="day-tab" data-day="Wednesday">Wed<small>03</small></button>
+                    <button class="day-tab" data-day="Thursday">Thu<small>04</small></button>
+                    <button class="day-tab" data-day="Friday">Fri<small>05</small></button>
+                    <button class="day-tab" data-day="Saturday">Sat<small>06</small></button>
+                    <button class="day-tab" data-day="Sunday">Sun<small>07</small></button>
+
+                </div>
+
+
+                <div class="selected-day-row">
+                    <h4 id="selectedDayTitle">Monday's meals</h4>
+                    <span id="dayMealCount">0 meals added</span>
+                </div>
+
+
+                <div class="meal-slots" id="mealSlots">
+
+                    <div class="empty-plan">
+                        <span>🍽️</span>
+                        <strong>Your plate is waiting</strong>
+                        <p>Add a meal from the menu to get started.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="planner-bottom">
+                    <span id="dayCalories">0 kcal planned</span>
+                    <button class="clear-day" id="clearDay">Clear this day</button>
+                </div>
+
+            </div>
+
+
+            <!-- ADD MEAL -->
+            <aside class="planner-side">
+
+                <div class="add-meal-card panel">
+
+                    <div class="side-card-heading">
+                        <div>
+                            <span class="eyebrow">BUILD YOUR PLATE</span>
+                            <h3>Add a meal</h3>
+                        </div>
+                        <span class="add-icon">＋</span>
+                    </div>
+
+                    <label class="field-label" for="mealType">Meal time</label>
+
+                    <select id="mealType" class="form-control">
+                        <option>Breakfast</option>
+                        <option>Lunch</option>
+                        <option>Dinner</option>
+                        <option>Snack</option>
+                    </select>
+
+                    <label class="field-label" for="mealSelect">Choose a meal</label>
+
+                    <select id="mealSelect" class="form-control"></select>
+
+                    <div class="meal-preview" id="mealPreview">
+                        <span>🥑</span>
+                        <div>
+                            <strong>Choose something tasty</strong>
+                            <small>Nutrition details will show here.</small>
+                        </div>
+                    </div>
+
+                    <button class="button button-primary full-button" id="addMealBtn">
+                        Add to my day ＋
+                    </button>
+
+                    <p class="tiny-note">
+                        Meal values are estimates and will vary by ingredients and portion size.
+                    </p>
+
+                </div>
+
+
+                <!-- WATER TRACKER -->
+                <div class="water-card">
+
+                    <div class="water-top">
+                        <div>
+                            <span class="eyebrow">A LITTLE HYDRATION</span>
+                            <h3>Water check-in</h3>
+                        </div>
+                        <span class="water-emoji">💧</span>
+                    </div>
+
+                    <div class="water-count">
+                        <strong id="waterCount">0</strong>
+                        <span> / 8 glasses</span>
+                    </div>
+
+                    <div class="water-track">
+                        <span id="waterProgress"></span>
+                    </div>
+
+                    <div class="water-actions">
+                        <button id="removeWater">−</button>
+                        <span>glasses today</span>
+                        <button id="addWater">+</button>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+
+        <!-- NUTRITION SUMMARY -->
+        <div class="nutrition-summary">
+
+            <div>
+                <span class="summary-icon">🔥</span>
+                <span>
+                    <small>Planned energy</small>
+                    <strong id="totalCalories">0 <small>kcal</small></strong>
+                </span>
+            </div>
+
+            <div>
+                <span class="summary-icon">💪</span>
+                <span>
+                    <small>Protein</small>
+                    <strong id="totalProtein">0 <small>g</small></strong>
+                </span>
+            </div>
+
+            <div>
+                <span class="summary-icon">🌾</span>
+                <span>
+                    <small>Carbohydrates</small>
+                    <strong id="totalCarbs">0 <small>g</small></strong>
+                </span>
+            </div>
+
+            <div>
+                <span class="summary-icon">🥜</span>
+                <span>
+                    <small>Fat</small>
+                    <strong id="totalFat">0 <small>g</small></strong>
+                </span>
+            </div>
+
+        </div>
+
+        <p class="disclaimer">
+            These figures are illustrative estimates for meal-planning practice,
+            not personalised dietary targets or medical advice.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- MEAL IDEAS -->
+<section class="section-wrap ideas-section" id="ideas">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="eyebrow">A LITTLE FOOD INSPIRATION</span>
+            <h2>What's cooking?</h2>
+        </div>
+
+        <p>
+            Easy-going meal ideas to help get you started.
+            Add any of these straight to your selected day.
+        </p>
+
+    </div>
+
+
+    <div class="filter-row" id="mealFilters">
+        <button class="filter-btn active" data-filter="All">All ideas</button>
+        <button class="filter-btn" data-filter="Breakfast">Breakfast</button>
+        <button class="filter-btn" data-filter="Lunch">Lunch</button>
+        <button class="filter-btn" data-filter="Dinner">Dinner</button>
+        <button class="filter-btn" data-filter="Snack">Snacks</button>
+    </div>
+
+
+    <div class="recipe-grid" id="recipeGrid"></div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+
+    <div class="section-wrap about-layout">
+
+        <div class="about-image-wrap">
+
+            <img
+                src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1000&q=85"
+                alt="Healthy food and fresh ingredients">
+
+            <span class="about-sticker">
+                A happier<br>kind of healthy ✳
+            </span>
+
+        </div>
+
+
+        <div class="about-copy">
+
+            <span class="eyebrow">A BIT ABOUT NUTRIPLAN</span>
+
+            <h2>Healthy habits<br>should feel <span>doable.</span></h2>
+
+            <p>
+                NutriPlan is a student-built meal planning project
+                with one simple idea: eating well should feel
+                approachable, not overwhelming.
+            </p>
+
+            <p>
+                It brings meal ideas, a weekly planner and a few
+                everyday trackers together in one friendly place.
+                There are no perfect plates here — just tools to
+                help you find a routine that suits you.
+            </p>
+
+            <div class="about-points">
+                <span>✓ Simple to use</span>
+                <span>✓ Flexible meal ideas</span>
+                <span>✓ Your plan stays on your device</span>
+            </div>
+
+            <a href="#planner" class="button button-dark">
+                Give it a go →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact-section section-wrap" id="contact">
+
+    <div class="contact-copy">
+
+        <span class="eyebrow">SAY HELLO</span>
+
+        <h2>Got a thought?<br><span>We're all ears.</span></h2>
+
+        <p>
+            Have an idea, spotted something odd or just want
+            to share feedback? Send a message using the form.
+        </p>
+
+        <div class="contact-doodle">
+            ✳ <span>We'd love to hear from you!</span>
+        </div>
+
+    </div>
+
+
+    <form class="contact-form panel" id="contactForm">
+
+        <div class="form-row">
+
+            <div>
+                <label class="field-label" for="contactName">Your name</label>
+                <input class="form-control" id="contactName"
+                    type="text" placeholder="e.g. Prajwal" required>
+            </div>
+
+            <div>
+                <label class="field-label" for="contactEmail">Email address</label>
+                <input class="form-control" id="contactEmail"
+                    type="email" placeholder="Prajwal@example.com" required>
+            </div>
+
+        </div>
+
+        <label class="field-label" for="contactSubject">What's it about?</label>
+
+        <select class="form-control" id="contactSubject">
+            <option>General feedback</option>
+            <option>Website suggestion</option>
+            <option>Report a problem</option>
+            <option>Other</option>
+        </select>
+
+        <label class="field-label" for="contactMessage">Your message</label>
+
+        <textarea class="form-control" id="contactMessage"
+            rows="4" placeholder="Write your message here..." required></textarea>
+
+        <button class="button button-primary full-button" type="submit">
+            Send message ↗
+        </button>
+
+        <p class="form-feedback" id="formFeedback" aria-live="polite">
+            Demo form: messages are not sent to a server.
+        </p>
+
+    </form>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="section-wrap footer-inner">
+
+        <div>
+            <a class="brand footer-brand" href="#home">
+                nutri<span>plan</span><b>.</b>
+            </a>
+            <p>Good food. Good mood. Better you.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#planner">Planner</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            Made as a student web project · <span id="year"></span>
+        </p>
+
+    </div>
+
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
