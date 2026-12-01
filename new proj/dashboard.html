@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard – NutriPlan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="page-head section-head">
+      <div><span class="eyebrow">Dashboard</span><h1 id="dash-welcome" style="font-size:clamp(1.9rem,4vw,2.6rem)" data-testid="dashboard-welcome"></h1><p id="dash-sub"></p></div>
+      <button class="btn btn-primary" id="regen-btn" data-testid="regenerate-recs-btn">↻ Regenerate recommendations</button>
+    </div>
+    <div id="dash-banner"></div>
+    <div class="stats" id="dash-stats"></div>
+
+    <div class="section-head"><div><h2>Today's recommended meals</h2><p class="muted small">Breakfast, lunch and dinner matched to your preferences. Prices are estimates per serving.</p></div></div>
+    <div class="grid grid-3" id="dash-recs" data-testid="dashboard-recs"></div>
+
+    <div class="section-head" style="margin-top:48px"><div><h2>Your weekly overview</h2></div><a href="meal-planner.html" class="btn btn-outline" data-testid="dash-open-planner-btn">Open meal planner</a></div>
+    <div class="card week-wrap" id="dash-week"></div>
+
+    <div class="section-head" style="margin-top:48px"><div><h2>Favourite meals</h2></div><a href="recipes.html" class="btn btn-ghost" data-testid="dash-browse-btn">Browse recipes</a></div>
+    <div class="grid grid-3" id="dash-favs"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

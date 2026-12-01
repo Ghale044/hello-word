@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Meal Planner – NutriPlan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="planner">
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="page-head"><span class="eyebrow">Meal planner</span><h1 style="font-size:clamp(1.9rem,4vw,2.6rem)">Your 7-day meal plan</h1>
+      <p>Replace any single meal without changing the others. Changes save automatically; use "Save plan" to keep a copy you can reload later.</p></div>
+    <div id="plan-banner"></div>
+    <div class="card toolbar">
+      <div><span class="muted small">Estimated weekly cost (all servings)</span><div class="big-num" id="plan-cost" data-testid="plan-cost"></div></div>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="gen-btn" data-testid="generate-plan-btn">↻ Generate new plan</button>
+        <button class="btn btn-outline" id="save-btn" data-testid="save-plan-btn">Save plan</button>
+        <a href="shopping-list.html" class="btn btn-ghost" data-testid="plan-shopping-btn">Shopping list →</a>
+      </div>
+    </div>
+    <div class="plan-grid" id="plan-grid" data-testid="plan-grid"></div>
+    <div class="card" style="padding:24px;margin-top:28px">
+      <h2 style="font-size:1.3rem">Saved plans</h2>
+      <ul class="saved-list" id="saved-plans"></ul>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="meal-planner.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriPlan – Personalised Weekly Meal Planning</title>
+  <meta name="description" content="NutriPlan builds personalised weekly meal plans, recipes and shopping lists around your diet, allergies, budget and time.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Personalised meal planning</span>
+          <h1>Eat well every week, planned around <span style="color:var(--green)">you</span>.</h1>
+          <p class="lead">NutriPlan turns your tastes, allergies, budget and cooking time into a 7-day meal plan, step-by-step recipes and a ready-made shopping list.</p>
+          <div class="btn-row" id="hero-cta">
+            <a href="signup.html" class="btn btn-primary btn-lg" data-testid="hero-get-started-btn">Start my free plan</a>
+            <a href="recipes.html" class="btn btn-ghost btn-lg" data-testid="hero-browse-btn">Browse recipes</a>
+          </div>
+          <div class="trust">
+            <div><b>32</b><span class="muted small">sample recipes</span></div>
+            <div><b>7</b><span class="muted small">world cuisines</span></div>
+            <div><b>2 min</b><span class="muted small">to set up</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=75" alt="Colourful vegetable bowl" onerror="this.onerror=null;this.src=FALLBACK_IMG">
+          <div class="float-card float-1"><span class="muted small">This week</span><b>21 meals planned</b></div>
+          <div class="float-card float-2"><span class="muted small">Allergy safe</span><b>✓ Nut-free</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Why NutriPlan</span><h2>Everything you need to plan your week</h2></div></div>
+        <div class="grid grid-4">
+          <div class="card feature"><div class="icon">🥗</div><h3>Truly personal</h3><p class="muted small">Recommendations respect your diet, favourite cuisines, skill level, time and budget.</p></div>
+          <div class="card feature"><div class="icon">🛡️</div><h3>Allergy first</h3><p class="muted small">Recipes containing your declared allergens are always excluded – no exceptions.</p></div>
+          <div class="card feature"><div class="icon">📅</div><h3>Flexible planner</h3><p class="muted small">Generate a 7-day plan and swap any single meal without touching the rest.</p></div>
+          <div class="card feature"><div class="icon">🛒</div><h3>Smart shopping</h3><p class="muted small">A combined, categorised list with estimated costs, built from your plan.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">How it works</span><h2>Three simple steps</h2></div></div>
+        <div class="grid grid-3 steps-row">
+          <div class="card step-card"><h3>Tell us about you</h3><p class="muted small">Answer a short questionnaire about your diet, allergies, tastes and budget.</p></div>
+          <div class="card step-card"><h3>Get your plan</h3><p class="muted small">We build breakfast, lunch and dinner for seven days using our rule-based engine.</p></div>
+          <div class="card step-card"><h3>Shop &amp; cook</h3><p class="muted small">Tick items off your shopping list and follow clear step-by-step recipes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Recipe library</span><h2>A taste of what's cooking</h2></div><a href="recipes.html" class="btn btn-outline" data-testid="home-all-recipes-btn">See all recipes</a></div>
+        <div class="grid grid-3" id="home-recipes"></div>
+        <h3 style="margin-top:36px">Cuisines we cover</h3>
+        <div class="cuisine-strip"><span>Nepali</span><span>Indian</span><span>British</span><span>Italian</span><span>Chinese</span><span>Japanese</span><span>Mediterranean</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cta-band">
+        <div><h2 style="margin:0">Ready to plan a better week?</h2><p style="margin:6px 0 0;opacity:.85">Free, private and saved only in your browser.</p></div>
+        <a href="signup.html" class="btn btn-lg" data-testid="cta-start-btn">Create my meal plan</a>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

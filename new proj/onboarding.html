@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Started – NutriPlan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="onboarding">
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="page-head" style="text-align:center">
+      <span class="eyebrow">Onboarding</span>
+      <h1 style="font-size:clamp(1.9rem,4vw,2.6rem)">Let's personalise your meals</h1>
+      <p style="margin:0 auto">Answer a few quick questions. Your answers stay in this browser only.</p>
+    </div>
+    <div class="card form-card">
+      <p class="small muted" id="ob-step-label" data-testid="onboarding-step-label"></p>
+      <div class="progress"><div id="ob-progress-bar"></div></div>
+      <form id="onboard-form" novalidate data-testid="onboarding-form"></form>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="onboarding.js"></script>
+</body>
+</html>

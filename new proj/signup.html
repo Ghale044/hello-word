@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up – NutriPlan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="signup">
+  <header id="site-header"></header>
+  <main class="container auth-wrap">
+    <div class="card auth-card">
+      <span class="eyebrow">Get started free</span>
+      <h1 class="auth-title">Create your account</h1>
+      <p class="muted small">Next you'll answer a short questionnaire so we can personalise your meals.</p>
+      <form id="auth-form" novalidate data-testid="signup-form">
+        <div class="field"><label for="a-name">Full name</label><input type="text" id="a-name" maxlength="40" autocomplete="name" placeholder="e.g. Asha Gurung" data-testid="signup-name-input"><p class="field-error" data-err="name" data-testid="error-name"></p></div>
+        <div class="field"><label for="a-email">Email</label><input type="email" id="a-email" autocomplete="email" placeholder="you@example.com" data-testid="signup-email-input"><p class="field-error" data-err="email" data-testid="error-email"></p></div>
+        <div class="field"><label for="a-password">Password</label><input type="password" id="a-password" autocomplete="new-password" placeholder="At least 8 characters, with a number" data-testid="signup-password-input"><p class="field-error" data-err="password" data-testid="error-password"></p></div>
+        <div class="field"><label for="a-confirm">Confirm password</label><input type="password" id="a-confirm" autocomplete="new-password" placeholder="Repeat your password" data-testid="signup-confirm-input"><p class="field-error" data-err="confirm" data-testid="error-confirm"></p></div>
+        <p class="field-error" id="auth-error" data-testid="auth-error"></p>
+        <button type="submit" class="btn btn-primary btn-lg" id="auth-submit" style="width:100%" data-testid="signup-submit-btn">Create account</button>
+      </form>
+      <p class="small" style="margin-top:18px">Already have an account? <a href="login.html" data-testid="go-login-link">Log in</a></p>
+      <p class="muted small auth-note">Your account is saved only in this browser (demo login, no server).</p>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="signup.js"></script>
+</body>
+</html>

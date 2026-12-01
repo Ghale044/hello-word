@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping List – NutriPlan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="shopping">
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="page-head"><span class="eyebrow">Shopping list</span><h1 style="font-size:clamp(1.9rem,4vw,2.6rem)">Your weekly shopping list</h1>
+      <p>Built automatically from your meal plan, with duplicates combined and quantities scaled to your household. Ticks are saved automatically.</p></div>
+    <div id="shop-banner"></div>
+    <div class="shop-layout">
+      <div class="shop-groups" id="shop-list" data-testid="shop-list"></div>
+      <aside class="side">
+        <div class="card">
+          <span class="muted small">Estimated total cost</span>
+          <div class="big-num" id="shop-total" data-testid="shop-total"></div>
+          <p class="small" style="margin:4px 0 12px">Still to buy (est.): <b id="shop-left" data-testid="shop-left"></b></p>
+          <div class="progress" style="margin:0 0 6px"><div id="shop-bar"></div></div>
+          <p class="muted small" id="shop-progress" data-testid="shop-progress"></p>
+          <button class="btn btn-ghost btn-sm" id="uncheck-btn" data-testid="shop-uncheck-btn">Clear all ticks</button>
+          <p class="muted small" style="margin-top:12px">Estimates use typical UK supermarket prices and may differ in store.</p>
+        </div>
+        <div class="card">
+          <h3>Add a custom item</h3>
+          <form id="custom-form" class="custom-form" novalidate>
+            <div class="field"><label for="c-name" class="small">Item</label><input type="text" id="c-name" placeholder="e.g. Oat milk" maxlength="40" data-testid="custom-name-input"></div>
+            <div class="field"><label for="c-qty" class="small">Quantity (optional)</label><input type="text" id="c-qty" placeholder="e.g. 1 litre" maxlength="20" data-testid="custom-qty-input"></div>
+            <div class="field"><label for="c-cat" class="small">Category</label><select id="c-cat" data-testid="custom-cat-select"></select></div>
+            <div class="field"><label for="c-cost" class="small">Estimated cost (£)</label><input type="number" id="c-cost" min="0" step="0.01" placeholder="0.00" data-testid="custom-cost-input"></div>
+            <p class="field-error" id="custom-error" data-testid="custom-error"></p>
+            <button type="submit" class="btn btn-primary" style="width:100%" data-testid="custom-add-btn">Add item</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="shopping-list.js"></script>
+</body>
+</html>

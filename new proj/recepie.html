@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Library – NutriPlan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="recipes">
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="page-head"><span class="eyebrow">Recipe library</span><h1 style="font-size:clamp(1.9rem,4vw,2.6rem)">Recipes from seven cuisines</h1>
+      <p>Search by name or ingredient and filter by cuisine, diet or meal. All prices are estimated per serving.</p></div>
+    <div class="card filters">
+      <input type="search" id="f-search" class="f-search" placeholder="Search recipes or ingredients…" data-testid="recipe-search-input">
+      <select id="f-cuisine" data-testid="recipe-cuisine-filter"></select>
+      <select id="f-diet" data-testid="recipe-diet-filter">
+        <option value="">All diets</option><option value="vegetarian">Vegetarian</option><option value="vegan">Vegan</option><option value="pescatarian">Pescatarian</option><option value="unrestricted">Unrestricted</option>
+      </select>
+      <select id="f-meal" data-testid="recipe-meal-filter">
+        <option value="">All meals</option><option value="breakfast">Breakfast</option><option value="lunch">Lunch</option><option value="dinner">Dinner</option>
+      </select>
+      <button class="btn btn-ghost btn-sm" id="f-reset" data-testid="recipe-reset-filters-btn">Reset</button>
+    </div>
+    <div class="section-head" style="margin-bottom:16px">
+      <p class="muted" id="recipe-count" data-testid="recipe-count"></p>
+      <label class="check-inline" id="safe-wrap"><input type="checkbox" id="f-safe" checked data-testid="recipe-safe-toggle"> Only show recipes safe for my allergies &amp; preferences</label>
+    </div>
+    <div class="grid grid-3" id="recipe-grid" data-testid="recipe-grid"></div>
+
+    <section class="card finder" id="finder">
+      <span class="eyebrow">Ingredient finder</span>
+      <h2>What's in your kitchen?</h2>
+      <p class="muted">Enter ingredients you already have (comma separated). We'll suggest recipes needing the fewest extra ingredients. Basics like salt and oil are assumed.</p>
+      <form class="finder-form" id="finder-form" novalidate>
+        <input type="text" id="finder-input" placeholder="e.g. rice, eggs, spinach" data-testid="finder-input">
+        <button type="submit" class="btn btn-primary" data-testid="finder-add-btn">Find recipes</button>
+        <button type="button" class="btn btn-ghost" id="finder-clear" data-testid="finder-clear-btn">Clear</button>
+      </form>
+      <p class="field-error" id="finder-error" data-testid="finder-error"></p>
+      <div class="tags" id="pantry-chips" data-testid="pantry-chips"></div>
+      <div id="finder-results" data-testid="finder-results"></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="recipes.js"></script>
+</body>
+</html>
